@@ -1,26 +1,8 @@
 # About me
 
-I mostly develop and maintain open-source Minecraft mods, porting them between older and newer versions (mainly to 1.12.2 and 1.20.1) while preserving gameplay, compatibility, and performance. Most of my projects involve backports and reviving mods that fell out of maintenance.
+I make and maintain open-source Minecraft mods, mostly backporting and reviving older mods that stopped getting updated (mainly for 1.12.2 and 1.20.1). I try to keep the original gameplay intact while fixing bugs and making sure things work cleanly in modpacks.
 
-
-# Development Philosophy
-
-- Preserve the original gameplay experience
-- Improve compatibility with the surrounding mod ecosystem
-- Fix issues where appropriate without changing the original design philosophy
-- Keep projects lightweight and easy to integrate into modpacks
-
-
-# Development Workflow
-
-- Manual implementation, reverse engineering, and debugging
-- AI tooling accelerates repetitive tasks, cross-version code translation, and debugging support
-- All code is manually reviewed, tested, and maintained
-
-
-# Maintenance
-
-These projects are developed as a hobby in my spare time, I do my best to maintain the projects I actively use and enjoy. Suggestions and bug reports are always welcome and inspire future improvements.
+I do this as a hobby in my free time, so I mainly maintain the projects I actually use. Feel free to open an issue for bug reports or suggestions, just keep in mind updates happen whenever I have the time.
 
 ---
 
