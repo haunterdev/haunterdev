@@ -4,7 +4,7 @@ I make and maintain open-source Minecraft mods, mostly backporting and reviving 
 
 I do this as a hobby in my free time, so I mainly maintain the projects I actually use. Feel free to open an issue for bug reports or suggestions, just keep in mind updates happen whenever I have the time.
 
----
+
 
 <div align="center">
 
