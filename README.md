@@ -10,5 +10,5 @@ I do this as a hobby in my free time, so I mainly maintain the projects I actual
 
 ## Find My Projects
 
-[![CurseForge](assets/curseforge.svg)](https://www.curseforge.com/members/xyhaunter/projects)
+[![CurseForge](assets/curseforge.svg)](https://www.curseforge.com/members/haunterdev/projects)
 [![Modrinth](assets/modrinth.svg)](https://modrinth.com/user/xyhaunter)
